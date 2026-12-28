@@ -571,6 +571,124 @@
     box-shadow: var(--depth-btn-hover) !important;
   }
 
+  .sync-compact-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .form-history-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .form-history-btn {
+    width: auto !important;
+    min-width: auto !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 10px !important;
+    min-height: 32px;
+    border-radius: 999px !important;
+    background: linear-gradient(145deg, var(--card-bg) 0%, var(--accent-light-bg) 100%) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text-main) !important;
+    font-size: 11.5px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    letter-spacing: 0.15px !important;
+    text-transform: none !important;
+    white-space: nowrap !important;
+    cursor: pointer;
+    box-shadow: var(--depth-btn) !important;
+    transition: transform 0.15s ease, border-color 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease !important;
+  }
+
+  body.dark-mode .form-history-btn {
+    background: linear-gradient(145deg, #2d2318 0%, #1d160e 100%) !important;
+    border-color: rgba(212, 175, 55, 0.34) !important;
+    color: #f8ecd0 !important;
+  }
+
+  .form-history-btn:hover:not(:disabled) {
+    border-color: var(--accent-gold) !important;
+    transform: translateY(-1px);
+    box-shadow: var(--depth-btn-hover) !important;
+  }
+
+  .form-history-btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  .form-history-btn:disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+
+  .form-history-btn .fh-icon {
+    font-size: 13px;
+    line-height: 1;
+    font-weight: 800;
+  }
+
+  .order-edit-banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .order-edit-banner .form-history-btn {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid rgba(180, 83, 9, 0.38) !important;
+    color: #7c3f05 !important;
+    padding: 5px 10px !important;
+    min-height: 30px;
+  }
+
+  body.dark-mode .order-edit-banner .form-history-btn {
+    background: rgba(34, 24, 14, 0.88) !important;
+    border-color: rgba(245, 158, 11, 0.45) !important;
+    color: #fde68a !important;
+  }
+
+  @media (max-width: 640px) {
+    .sync-compact-row {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .sync-compact-right {
+      flex: 1 1 100%;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .form-history-btn {
+      padding: 6px 9px !important;
+      font-size: 11px !important;
+      min-height: 30px;
+    }
+  }
+
+  @media (max-width: 390px) {
+    .form-history-btn .fh-label {
+      font-size: 10.5px;
+    }
+    .form-history-btn {
+      padding: 5px 8px !important;
+      gap: 3px;
+    }
+  }
+
   .sync-dot-live {
     width: 8px;
     height: 8px;
@@ -2283,6 +2401,132 @@
     border-radius: 8px;
     white-space: nowrap;
     box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+  }
+
+  .order-action-btns {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .order-action-btns button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    border-radius: 8px;
+    min-height: 32px;
+    cursor: pointer;
+    transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+  }
+
+  .order-action-btns button:hover {
+    filter: brightness(1.06);
+  }
+
+  .order-action-btns button:active {
+    transform: translateY(1px);
+  }
+
+  .btn-order-edit {
+    background: linear-gradient(155deg, #f59e0b 0%, #d97706 60%, #b45309 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(254, 243, 199, 0.48) !important;
+    box-shadow: 0 3px 8px rgba(180, 83, 9, 0.28) !important;
+  }
+
+  body.dark-mode .btn-order-edit {
+    background: linear-gradient(155deg, #f59e0b 0%, #b45309 100%) !important;
+    border-color: rgba(253, 230, 138, 0.35) !important;
+  }
+
+  .ledger-table tbody tr.is-editing-row td {
+    background: rgba(245, 158, 11, 0.13) !important;
+    box-shadow: inset 0 1px 0 rgba(217, 119, 6, 0.45), inset 0 -1px 0 rgba(217, 119, 6, 0.45);
+  }
+
+  body.dark-mode .ledger-table tbody tr.is-editing-row td {
+    background: rgba(245, 158, 11, 0.18) !important;
+  }
+
+  .order-edit-banner {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 11px 14px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(217, 119, 6, 0.08));
+    border: 1.5px solid rgba(217, 119, 6, 0.52);
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .order-edit-banner-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    flex: 1 1 200px;
+    line-height: 1.35;
+  }
+
+  .order-edit-banner button {
+    width: auto;
+    min-width: auto;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: 1px solid rgba(107, 100, 86, 0.35);
+    background: #6b6456;
+    color: #fff;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .btn-cancel-edit {
+    background: linear-gradient(160deg, #7c7265 0%, #574f45 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    box-shadow: 0 4px 0 #3a342d, 0 8px 16px -3px rgba(0, 0, 0, 0.25) !important;
+  }
+
+  @media (max-width: 1023px) {
+    .order-action-btns {
+      gap: 5px;
+    }
+    .order-action-btns button {
+      padding: 6px 9px;
+      font-size: 11.5px;
+      min-height: 31px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .order-action-btns {
+      flex-wrap: wrap;
+      justify-content: center;
+      min-width: 128px;
+      max-width: 172px;
+      gap: 5px;
+    }
+    .order-action-btns button {
+      flex: 1 1 auto;
+      padding: 6px 8px;
+      font-size: 11px;
+      min-height: 30px;
+    }
   }
 
   /* Trash Section Styling */
@@ -4790,7 +5034,7 @@
     }
   }
   </style>
-<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+</head>
 <body>
 
 <div id="adminLoginScreen" class="admin-login-screen">
@@ -4980,11 +5224,23 @@
         </span>
         <span class="sale-order-toggle-text">Naya Sale Order</span>
       </button>
-      <button type="button" class="sync-badge-btn" id="syncInfoTriggerBtn" onclick="openSyncInfoModal()" title="Firebase Live Sync aur Activity Dekhein" aria-label="Firebase Live Sync aur Activity Dekhein">
-        <span class="sync-dot-live" id="syncStatusDot"></span>
-        <span>☁️ Sync &amp; Activity</span>
-        <span class="sync-count-chip" id="syncMiniBadgeCount">Live</span>
-      </button>
+      <div class="sync-compact-right">
+        <div class="form-history-group" role="group" aria-label="Form Undo Redo">
+          <button type="button" class="form-history-btn btn-history-undo" onclick="undoFormChange()" title="Undo (Ctrl + Z)" aria-label="Undo (Ctrl + Z)" disabled>
+            <span class="fh-icon" aria-hidden="true">↩</span>
+            <span class="fh-label">Undo</span>
+          </button>
+          <button type="button" class="form-history-btn btn-history-redo" onclick="redoFormChange()" title="Redo (Ctrl + Y)" aria-label="Redo (Ctrl + Y)" disabled>
+            <span class="fh-icon" aria-hidden="true">↪</span>
+            <span class="fh-label">Redo</span>
+          </button>
+        </div>
+        <button type="button" class="sync-badge-btn" id="syncInfoTriggerBtn" onclick="openSyncInfoModal()" title="Firebase Live Sync aur Activity Dekhein" aria-label="Firebase Live Sync aur Activity Dekhein">
+          <span class="sync-dot-live" id="syncStatusDot"></span>
+          <span>☁️ Sync &amp; Activity</span>
+          <span class="sync-count-chip" id="syncMiniBadgeCount">Live</span>
+        </button>
+      </div>
     </div>
 
     <div class="mandatory-notice-bar" id="mandatoryNoticeBar" role="alert">
@@ -4997,6 +5253,24 @@
       <div class="draft-restore-actions">
         <button type="button" onclick="restoreSavedDraft()" style="background:var(--accent-gold); color:#fff; border:none;">📥 Draft Load Karein</button>
         <button type="button" onclick="dismissSavedDraft()" style="background:#6b6456; color:#fff; border:none;">✖️ Hatayein</button>
+      </div>
+    </div>
+
+    <div class="order-edit-banner" id="orderEditBanner" role="status" aria-live="polite">
+      <div class="order-edit-banner-text">
+        <span>✏️</span>
+        <span id="orderEditBannerText">Order Edit Mode Active — changes karke Update par click karein.</span>
+      </div>
+      <div class="order-edit-banner-actions">
+        <button type="button" class="form-history-btn btn-history-undo" onclick="undoFormChange()" title="Undo (Ctrl + Z)" aria-label="Undo Edit (Ctrl + Z)" disabled>
+          <span class="fh-icon" aria-hidden="true">↩</span>
+          <span class="fh-label">Undo</span>
+        </button>
+        <button type="button" class="form-history-btn btn-history-redo" onclick="redoFormChange()" title="Redo (Ctrl + Y)" aria-label="Redo Edit (Ctrl + Y)" disabled>
+          <span class="fh-icon" aria-hidden="true">↪</span>
+          <span class="fh-label">Redo</span>
+        </button>
+        <button type="button" id="cancelOrderEditBtn" onclick="cancelOrderEdit()">✖️ Edit Cancel</button>
       </div>
     </div>
 
@@ -5211,6 +5485,7 @@
 
         <div class="button-group">
             <button type="submit" id="submitOrderBtn" class="btn-submit">💾 Data Save Karein</button>
+            <button type="button" id="cancelOrderEditFormBtn" class="btn-cancel-edit" onclick="cancelOrderEdit()" style="display:none;">✖️ Edit Cancel Karein</button>
             <button type="button" class="btn-csv" onclick="openExportModal()">📊 Excel / CSV Export</button>
             <button type="button" class="btn-calc" id="marginCalcToggleBtn" onclick="toggleCalc()" aria-expanded="false" aria-controls="marginCalc">🧮 Margin Calculator</button>
             <button type="button" id="generateBillBtn" class="btn-bill" onclick="openBillModal()">📄 Bill Banayein</button>
@@ -6532,6 +6807,184 @@
   let breakdownChartInstance = null;
   let analyticsViewMode = 'trend';
   let editingPartialId = null;
+  let editingOrderId = null;
+
+  // Local Form Undo/Redo History (client-side only; Firebase updates only on final Save / Update)
+  const FORM_HISTORY_MAX = 60;
+  const FORM_HISTORY_FIELD_IDS = [
+    'date', 'productImageData', 'category', 'productName', 'quantity',
+    'custName', 'custPhone', 'custAddress', 'supplierName', 'supAddress',
+    'buyPrice', 'shipping', 'sellPrice', 'custom_paymentMode',
+    'custom_paymentStatus', 'partialAmount', 'notes'
+  ];
+  let formHistoryStack = [];
+  let formHistoryIndex = -1;
+  let formHistoryTimer = null;
+  let isApplyingFormHistory = false;
+
+  function captureFormSnapshot() {
+    const snap = {};
+    FORM_HISTORY_FIELD_IDS.forEach((fid) => {
+      const el = document.getElementById(fid);
+      snap[fid] = el ? String(el.value ?? '') : '';
+    });
+    const metaEl = document.getElementById('productImageMeta');
+    snap.__productImageMeta = metaEl ? String(metaEl.textContent || '') : '';
+    return snap;
+  }
+
+  function serializeFormSnapshot(snap) {
+    return JSON.stringify(snap);
+  }
+
+  function updateFormHistoryButtons() {
+    const canUndo = formHistoryIndex > 0;
+    const canRedo = formHistoryIndex >= 0 && formHistoryIndex < formHistoryStack.length - 1;
+    document.querySelectorAll('.btn-history-undo').forEach((btn) => {
+      btn.disabled = !canUndo;
+      btn.setAttribute('aria-disabled', canUndo ? 'false' : 'true');
+    });
+    document.querySelectorAll('.btn-history-redo').forEach((btn) => {
+      btn.disabled = !canRedo;
+      btn.setAttribute('aria-disabled', canRedo ? 'false' : 'true');
+    });
+  }
+
+  function recordFormHistorySnapshot() {
+    if (isApplyingFormHistory) return;
+    clearTimeout(formHistoryTimer);
+    formHistoryTimer = null;
+    const snap = captureFormSnapshot();
+    const serialized = serializeFormSnapshot(snap);
+    if (formHistoryIndex >= 0 && formHistoryStack[formHistoryIndex]) {
+      if (serializeFormSnapshot(formHistoryStack[formHistoryIndex]) === serialized) {
+        updateFormHistoryButtons();
+        return;
+      }
+    }
+    if (formHistoryIndex < formHistoryStack.length - 1) {
+      formHistoryStack = formHistoryStack.slice(0, formHistoryIndex + 1);
+    }
+    formHistoryStack.push(snap);
+    if (formHistoryStack.length > FORM_HISTORY_MAX) {
+      const drop = formHistoryStack.length - FORM_HISTORY_MAX;
+      formHistoryStack.splice(0, drop);
+      formHistoryIndex = formHistoryStack.length - 1;
+    } else {
+      formHistoryIndex = formHistoryStack.length - 1;
+    }
+    updateFormHistoryButtons();
+  }
+
+  function scheduleFormHistoryRecord() {
+    if (isApplyingFormHistory) return;
+    clearTimeout(formHistoryTimer);
+    formHistoryTimer = setTimeout(() => {
+      formHistoryTimer = null;
+      recordFormHistorySnapshot();
+    }, 220);
+  }
+
+  function flushPendingFormHistory() {
+    if (formHistoryTimer) {
+      clearTimeout(formHistoryTimer);
+      formHistoryTimer = null;
+      recordFormHistorySnapshot();
+    }
+  }
+
+  function resetFormHistoryBaseline() {
+    clearTimeout(formHistoryTimer);
+    formHistoryTimer = null;
+    formHistoryStack = [captureFormSnapshot()];
+    formHistoryIndex = 0;
+    updateFormHistoryButtons();
+  }
+
+  function applyFormSnapshot(snap) {
+    if (!snap) return;
+    isApplyingFormHistory = true;
+    try {
+      const setVal = (fid, v) => {
+        const el = document.getElementById(fid);
+        if (el) el.value = v === undefined || v === null ? '' : String(v);
+      };
+      setVal('date', snap.date);
+      setVal('category', snap.category);
+      setVal('productName', snap.productName);
+      setVal('quantity', snap.quantity || '1');
+      setVal('custName', snap.custName);
+      setVal('custPhone', snap.custPhone);
+      setVal('custAddress', snap.custAddress);
+      setVal('supplierName', snap.supplierName);
+      setVal('supAddress', snap.supAddress);
+      setVal('buyPrice', snap.buyPrice);
+      setVal('shipping', snap.shipping);
+      setVal('sellPrice', snap.sellPrice);
+      setVal('notes', snap.notes);
+
+      const modeEl = document.getElementById('custom_paymentMode');
+      if (modeEl && snap.custom_paymentMode !== undefined) {
+        if (typeof setSelectValueByMatch === 'function') {
+          setSelectValueByMatch(modeEl, snap.custom_paymentMode, ['upi', 'cash', 'bank', 'card']);
+        } else {
+          modeEl.value = snap.custom_paymentMode;
+        }
+      }
+
+      const statusEl = document.getElementById('custom_paymentStatus');
+      if (statusEl && snap.custom_paymentStatus !== undefined) {
+        if (typeof setSelectValueByMatch === 'function') {
+          setSelectValueByMatch(statusEl, snap.custom_paymentStatus, ['paid', 'pending', 'partial', 'cod']);
+        } else {
+          statusEl.value = snap.custom_paymentStatus;
+        }
+      }
+
+      if (typeof handlePaymentStatusChange === 'function') handlePaymentStatusChange();
+      if ((document.getElementById('custom_paymentStatus')?.value || '').startsWith('Partial')) {
+        setVal('partialAmount', snap.partialAmount);
+        if (typeof updatePartialSummary === 'function') updatePartialSummary();
+      } else {
+        setVal('partialAmount', '');
+      }
+
+      if (typeof applySelectedProductImage === 'function') {
+        applySelectedProductImage(snap.productImageData || '', snap.__productImageMeta || '', true);
+      } else {
+        setVal('productImageData', snap.productImageData || '');
+      }
+    } finally {
+      isApplyingFormHistory = false;
+      updateFormHistoryButtons();
+    }
+  }
+
+  window.undoFormChange = () => {
+    flushPendingFormHistory();
+    if (formHistoryIndex <= 0) {
+      updateFormHistoryButtons();
+      return;
+    }
+    formHistoryIndex -= 1;
+    applyFormSnapshot(formHistoryStack[formHistoryIndex]);
+    if (typeof showAppToast === 'function') {
+      showAppToast('↩ Pichhla change Undo ho gaya.');
+    }
+  };
+
+  window.redoFormChange = () => {
+    flushPendingFormHistory();
+    if (formHistoryIndex < 0 || formHistoryIndex >= formHistoryStack.length - 1) {
+      updateFormHistoryButtons();
+      return;
+    }
+    formHistoryIndex += 1;
+    applyFormSnapshot(formHistoryStack[formHistoryIndex]);
+    if (typeof showAppToast === 'function') {
+      showAppToast('↪ Change Redo (wapas) ho gaya.');
+    }
+  };
 
   // Standard FIPS 180-4 Pure-JS SHA-256 + Key-Stretching so Admin Passwords work securely in https, localhost, iframe & file://
   const SHA256_K = [
@@ -7116,9 +7569,9 @@
   handlePaymentStatusChange();
 
   window.runReverseCalc = () => {
-    const buy = parseFloat(document.getElementById('calcBuy')?.value) || 0;
-    const ship = parseFloat(document.getElementById('calcShip')?.value) || 0;
-    const profitPct = parseFloat(document.getElementById('calcProfitPct')?.value) || 0;
+    const buy = Math.max(0, parseFloat(document.getElementById('calcBuy')?.value) || 0);
+    const ship = Math.max(0, parseFloat(document.getElementById('calcShip')?.value) || 0);
+    const profitPct = Math.max(0, parseFloat(document.getElementById('calcProfitPct')?.value) || 0);
 
     const baseCost = buy + ship;
     const rawSell = baseCost + (baseCost * (profitPct / 100));
@@ -8018,8 +8471,10 @@
         ? `<button type="button" class="order-thumb-btn" onclick="openOrderImageLightboxById('${safeJsIdArg(item.id)}')" title="Product Image Dekhein"><img class="order-thumb-img" src="${escapeHtml(imgSrc)}" alt="${escapeHtml(item.productName || 'Product')}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>`
         : `<div class="order-thumb-empty" aria-label="No Image"><span>🖼️</span><span>No Photo</span></div>`;
 
+      const isEditingRow = Boolean(editingOrderId && item.id === editingOrderId);
+
       rowsHtml += `
-        <tr>
+        <tr${isEditingRow ? ' class="is-editing-row"' : ''}>
           <td class="col-nowrap">${escapeHtml(itemDate) || '-'}</td>
           <td class="col-thumb">${thumbCellHtml}</td>
           <td class="col-text">${escapeHtml(toHinglishDisplay(item.category)) || '-'}</td>
@@ -8052,9 +8507,10 @@
           <td class="col-text">${escapeHtml(item.notes) || '-'}</td>
           <td class="col-nowrap">${adminActivityHtml}</td>
           <td>
-            <div class="action-btns">
-              <button type="button" onclick="openRowBill('${safeJsIdArg(item.id)}')" style="background:var(--success); color:#fff; border:none;">📄 Bill</button>
-              <button type="button" onclick="deleteEntry('${safeJsIdArg(item.id)}')" style="background:var(--error); color:#fff; border:none;">🗑️ Delete</button>
+            <div class="action-btns order-action-btns">
+              <button type="button" class="btn-order-edit" onclick="startEditOrder('${safeJsIdArg(item.id)}')" title="Entry Edit Karein" aria-label="Entry Edit Karein">✏️ Edit</button>
+              <button type="button" onclick="openRowBill('${safeJsIdArg(item.id)}')" style="background:var(--success); color:#fff; border:none;" title="Bill Banayein" aria-label="Bill Banayein">📄 Bill</button>
+              <button type="button" onclick="deleteEntry('${safeJsIdArg(item.id)}')" style="background:var(--error); color:#fff; border:none;" title="Delete Karein" aria-label="Delete Karein">🗑️ Delete</button>
             </div>
           </td>
         </tr>
@@ -8159,6 +8615,140 @@
 
     if (typeof window.refreshKhataDashboard === 'function') {
       window.refreshKhataDashboard();
+    }
+  };
+
+  function setSelectValueByMatch(selectEl, rawValue, fallbackPrefixList) {
+    if (!selectEl) return;
+    const val = String(rawValue || '').trim();
+    if (!val) return;
+    const exact = Array.from(selectEl.options).find(o => o.value === val);
+    if (exact) {
+      selectEl.value = exact.value;
+      return;
+    }
+    const lowerVal = val.toLowerCase();
+    const byPrefix = Array.from(selectEl.options).find(o => {
+      const optLower = o.value.toLowerCase();
+      return optLower.startsWith(lowerVal.split('(')[0].trim()) ||
+        (Array.isArray(fallbackPrefixList) && fallbackPrefixList.some(p => lowerVal.startsWith(p) && optLower.startsWith(p)));
+    });
+    if (byPrefix) {
+      selectEl.value = byPrefix.value;
+      return;
+    }
+    const opt = document.createElement('option');
+    opt.value = val;
+    opt.textContent = toHinglishDisplay(val);
+    selectEl.appendChild(opt);
+    selectEl.value = val;
+  }
+
+  window.startEditOrder = (rawId) => {
+    if (!requireAuthenticatedAdmin()) return;
+    const id = decodeJsIdArg(rawId);
+    const item = allData.find(d => d.id === id);
+    if (!item) {
+      showAppToast('Yeh entry nahi mili — list refresh karke dubara koshish karein.', true);
+      return;
+    }
+
+    editingOrderId = id;
+    hideValidationNoticeBar();
+    const draftBar = document.getElementById('draftRestoreBar');
+    if (draftBar) draftBar.style.display = 'none';
+
+    const setVal = (fieldId, val) => {
+      const el = document.getElementById(fieldId);
+      if (el) el.value = (val === undefined || val === null) ? '' : String(val);
+    };
+
+    setVal('date', normalizeOrderDate(item.date) || new Date().toISOString().split('T')[0]);
+    const upInp = document.getElementById('productImageUploadInput');
+    const camInp = document.getElementById('productImageCameraInput');
+    if (upInp) upInp.value = '';
+    if (camInp) camInp.value = '';
+    const existingImg = sanitizeProductImageSrc(item.productImage || '');
+    applySelectedProductImage(existingImg, existingImg ? 'Saved Product Image (Edit Mode)' : '');
+
+    setVal('category', item.category || '');
+    setVal('productName', item.productName || '');
+    setVal('quantity', Math.max(1, parseFloat(item.quantity) || 1));
+    setVal('custName', item.custName || '');
+    setVal('custPhone', item.custPhone || '');
+    setVal('custAddress', item.custAddress || '');
+    setVal('supplierName', item.supplierName || '');
+    setVal('supAddress', item.supAddress || '');
+    setVal('buyPrice', (item.buyPrice !== undefined && item.buyPrice !== null && item.buyPrice !== '') ? item.buyPrice : '');
+    setVal('shipping', (item.shipping !== undefined && item.shipping !== null && item.shipping !== '' && parseFloat(item.shipping) !== 0) ? item.shipping : (item.shipping === 0 || item.shipping === '0' ? '0' : ''));
+    setVal('sellPrice', (item.sellPrice !== undefined && item.sellPrice !== null && item.sellPrice !== '') ? item.sellPrice : '');
+    setVal('notes', item.notes || '');
+
+    setSelectValueByMatch(document.getElementById('custom_paymentMode'), item.paymentMode || 'UPI / GPay', ['upi', 'cash', 'bank', 'card']);
+    setSelectValueByMatch(document.getElementById('custom_paymentStatus'), item.paymentStatus || 'Paid (पूरा भुगतान)', ['paid', 'pending', 'partial', 'cod']);
+    handlePaymentStatusChange();
+
+    const currentStatus = document.getElementById('custom_paymentStatus')?.value || '';
+    if (currentStatus.startsWith('Partial')) {
+      const paidVal = parseFloat(item.paidAmount);
+      setVal('partialAmount', !isNaN(paidVal) ? paidVal : '');
+      updatePartialSummary();
+    }
+
+    const banner = document.getElementById('orderEditBanner');
+    const bannerText = document.getElementById('orderEditBannerText');
+    if (banner && bannerText) {
+      bannerText.textContent = `Edit Mode Active: ${item.custName || 'Customer'} — ${item.productName || 'Order'} (${normalizeOrderDate(item.date) || '-'}). Changes karke Update par click karein.`;
+      banner.style.display = 'flex';
+    }
+
+    const submitBtn = document.getElementById('submitOrderBtn');
+    if (submitBtn) submitBtn.innerHTML = '✅ Order Update Karein';
+    const cancelFormBtn = document.getElementById('cancelOrderEditFormBtn');
+    if (cancelFormBtn) cancelFormBtn.style.display = '';
+    const toggleText = document.querySelector('#saleOrderHeaderToggle .sale-order-toggle-text');
+    if (toggleText) toggleText.textContent = 'Order Edit Mode';
+
+    resetFormHistoryBaseline();
+    scheduleRenderUI(0);
+    const formCard = document.querySelector('.form-container');
+    if (formCard && typeof formCard.scrollIntoView === 'function') {
+      formCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    showAppToast(`✏️ Edit Mode: ${item.custName || 'Customer'} (${item.productName || 'Order'}) form mein load ho gaya.`);
+  };
+
+  window.cancelOrderEdit = (options) => {
+    const opts = options || {};
+    editingOrderId = null;
+
+    const banner = document.getElementById('orderEditBanner');
+    if (banner) banner.style.display = 'none';
+    const submitBtn = document.getElementById('submitOrderBtn');
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = '💾 Data Save Karein';
+    }
+    const cancelFormBtn = document.getElementById('cancelOrderEditFormBtn');
+    if (cancelFormBtn) cancelFormBtn.style.display = 'none';
+    const toggleText = document.querySelector('#saleOrderHeaderToggle .sale-order-toggle-text');
+    if (toggleText) toggleText.textContent = 'Naya Sale Order';
+
+    if (!opts.keepValues) {
+      const form = document.getElementById('ledgerForm');
+      if (form) form.reset();
+      clearProductImageSelection();
+      setTodayDate();
+      const qtyEl = document.getElementById('quantity');
+      if (qtyEl) qtyEl.value = 1;
+      handlePaymentStatusChange();
+      hideValidationNoticeBar();
+    }
+
+    resetFormHistoryBaseline();
+    scheduleRenderUI(0);
+    if (!opts.silent) {
+      showAppToast('Edit mode band kar diya gaya.');
     }
   };
 
@@ -8498,6 +9088,7 @@
     if (!db) {
       allData = allData.filter(d => d.id !== id);
       trashData.unshift({ id, ...trashPayload });
+      if (editingOrderId === id) cancelOrderEdit({ silent: true });
       saveLocalOrdersCache();
       saveLocalTrashCache();
       rebuildOrderSuggestionsFromData();
@@ -8516,6 +9107,7 @@
         trashedAt: firebase.firestore.FieldValue.serverTimestamp()
       });
       await db.collection('orders').doc(id).delete();
+      if (editingOrderId === id) cancelOrderEdit({ silent: true });
       logAdminActivity('MOVE_TO_TRASH', `${item.custName || 'Customer'} (${item.productName || 'Item'}) moved to Trash`, id);
       if (!ordersSyncedFromFirebase) {
         await syncOrdersAndTrashFromRest('☁️ Firebase REST Sync Active');
@@ -8543,6 +9135,7 @@
 
     if (!db) {
       allData = allData.filter(d => d.id !== id);
+      if (editingOrderId === id) cancelOrderEdit({ silent: true });
       saveLocalOrdersCache();
       rebuildOrderSuggestionsFromData();
       updateMonthDropdown();
@@ -8556,6 +9149,7 @@
 
     try {
       await db.collection('orders').doc(id).delete();
+      if (editingOrderId === id) cancelOrderEdit({ silent: true });
       logAdminActivity('PERM_DELETE', `${item?.custName || 'Order'} permanently deleted`, id);
       if (!ordersSyncedFromFirebase) {
         await syncOrdersAndTrashFromRest('☁️ Firebase REST Sync Active');
@@ -9582,7 +10176,7 @@
     });
   }
 
-  function applySelectedProductImage(dataUrl, metaLabel) {
+  function applySelectedProductImage(dataUrl, metaLabel, skipHistory) {
     const clean = sanitizeProductImageSrc(dataUrl);
     const hiddenInp = document.getElementById('productImageData');
     const previewWrap = document.getElementById('productImagePreviewWrap');
@@ -9593,6 +10187,9 @@
     if (previewImg) previewImg.src = clean;
     if (metaEl) metaEl.textContent = metaLabel || 'Compressed & Firebase Save Ready';
     if (previewWrap) previewWrap.classList.toggle('is-visible', Boolean(clean));
+    if (!skipHistory && typeof recordFormHistorySnapshot === 'function') {
+      recordFormHistorySnapshot();
+    }
   }
 
   window.clearProductImageSelection = () => {
@@ -10880,6 +11477,7 @@ ${drawingRelsXml}
           bankExpense += amt;
           ms.bank -= amt;
           bankBreakdown.set(bankName, (bankBreakdown.get(bankName) || 0) - amt);
+          ms.banks.set(bankName, (ms.banks.get(bankName) || 0) - amt);
         } else {
           cashExpense += amt;
           ms.cash -= amt;
@@ -11794,6 +12392,7 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
     }
     const bar = document.getElementById('draftRestoreBar');
     if (bar) bar.style.display = 'none';
+    if (typeof recordFormHistorySnapshot === 'function') recordFormHistorySnapshot();
     showFormFeedback('📥 Adhoora draft form mein load ho gaya hai!', false);
   };
 
@@ -12894,6 +13493,16 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
 
     const productImage = sanitizeProductImageSrc(document.getElementById('productImageData')?.value || '');
 
+    const isEditingExisting = Boolean(editingOrderId);
+    const targetEditId = editingOrderId;
+    const existingItem = isEditingExisting ? allData.find(o => o.id === targetEditId) : null;
+
+    if (isEditingExisting && !existingItem) {
+      showAppToast('Edit ki ja rahi entry ab maujood nahi hai. Edit mode band kiya ja raha hai.', true);
+      cancelOrderEdit({ silent: true });
+      return;
+    }
+
     const payload = {
       date: document.getElementById('date').value,
       productImage,
@@ -12915,11 +13524,11 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
       paymentStatus,
       paidAmount,
       dueAmount,
-      createdByAdminId: currentAdmin.adminId,
-      createdByAdminName: currentAdmin.adminName,
+      createdByAdminId: existingItem ? (existingItem.createdByAdminId || currentAdmin.adminId) : currentAdmin.adminId,
+      createdByAdminName: existingItem ? (existingItem.createdByAdminName || currentAdmin.adminName) : currentAdmin.adminName,
       updatedByAdminId: currentAdmin.adminId,
       updatedByAdminName: currentAdmin.adminName,
-      lastAction: 'Added New Entry',
+      lastAction: isEditingExisting ? 'Edited Order' : 'Added New Entry',
       lastActionAtMs: Date.now()
     };
 
@@ -12927,60 +13536,86 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
     const prevText = submitBtn ? submitBtn.innerHTML : '';
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.innerHTML = '⏳ Save ho raha hai...';
+      submitBtn.innerHTML = isEditingExisting ? '⏳ Update ho raha hai...' : '⏳ Save ho raha hai...';
     }
 
     try {
       saveAllSubmittedFieldSuggestions(payload);
-      if (db && typeof firebase !== 'undefined') {
-        const addedRef = await db.collection("orders").add({
-          ...payload,
-          createdAt: firebase.firestore.FieldValue.serverTimestamp()
-        });
-        if (addedRef?.id && !allData.some(o => o.id === addedRef.id)) {
-          allData.unshift({ id: addedRef.id, ...payload });
-          allData = sortOrdersList(allData);
-          saveLocalOrdersCache();
-          rebuildOrderSuggestionsFromData();
-          updateMonthDropdown();
-          scheduleRenderUI(0);
+      if (isEditingExisting && targetEditId) {
+        if (db && typeof firebase !== 'undefined') {
+          await db.collection("orders").doc(targetEditId).update({
+            ...payload,
+            updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+          });
         }
-        logAdminActivity('ADD_ORDER', `${payload.custName || 'Customer'} - ${payload.productName || 'Item'} (₹${sellPrice.toFixed(0)})`, addedRef?.id || null);
-        // Clear saved cloud draft in background so transaction completes without blocking UI
-        db.collection('drafts').doc('currentDraft').set({
-          category: '', productName: '', quantity: '1', custName: '', custPhone: '',
-          custAddress: '', supplierName: '', supAddress: '', buyPrice: '', shipping: '',
-          sellPrice: '', notes: '', partialAmount: '', hasActiveDraft: false,
-          updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-        }, { merge: true }).catch(() => {});
-        if (!ordersSyncedFromFirebase) {
-          syncOrdersAndTrashFromRest('☁️ Firebase REST Sync Active').catch(() => {});
+        const idx = allData.findIndex(o => o.id === targetEditId);
+        if (idx !== -1) {
+          allData[idx] = { ...allData[idx], ...payload, id: targetEditId };
         }
-      } else {
-        const localId = 'LOCAL-' + Date.now();
-        allData.unshift({ id: localId, ...payload });
-        sortOrdersList(allData);
+        allData = sortOrdersList(allData);
         saveLocalOrdersCache();
         rebuildOrderSuggestionsFromData();
         updateMonthDropdown();
-        renderUI();
-        logAdminActivity('ADD_ORDER', `${payload.custName || 'Customer'} - ${payload.productName || 'Item'} (₹${sellPrice.toFixed(0)})`, localId);
+        scheduleRenderUI(0);
+        logAdminActivity('EDIT_ORDER', `${payload.custName || 'Customer'} - ${payload.productName || 'Item'} (₹${sellPrice.toFixed(0)})`, targetEditId);
+        if (db && !ordersSyncedFromFirebase) {
+          syncOrdersAndTrashFromRest('☁️ Firebase REST Sync Active').catch(() => {});
+        }
+        cancelOrderEdit({ silent: true });
+        showFormFeedback(`✅ Order (${currentAdmin.adminName}) Firebase mein update ho gaya!`, false);
+        showAppToast(`✅ Order successfully update ho gaya!`);
+      } else {
+        if (db && typeof firebase !== 'undefined') {
+          const addedRef = await db.collection("orders").add({
+            ...payload,
+            createdAt: firebase.firestore.FieldValue.serverTimestamp()
+          });
+          if (addedRef?.id && !allData.some(o => o.id === addedRef.id)) {
+            allData.unshift({ id: addedRef.id, ...payload });
+            allData = sortOrdersList(allData);
+            saveLocalOrdersCache();
+            rebuildOrderSuggestionsFromData();
+            updateMonthDropdown();
+            scheduleRenderUI(0);
+          }
+          logAdminActivity('ADD_ORDER', `${payload.custName || 'Customer'} - ${payload.productName || 'Item'} (₹${sellPrice.toFixed(0)})`, addedRef?.id || null);
+          // Clear saved cloud draft in background so transaction completes without blocking UI
+          db.collection('drafts').doc('currentDraft').set({
+            category: '', productName: '', quantity: '1', custName: '', custPhone: '',
+            custAddress: '', supplierName: '', supAddress: '', buyPrice: '', shipping: '',
+            sellPrice: '', notes: '', partialAmount: '', hasActiveDraft: false,
+            updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+          }, { merge: true }).catch(() => {});
+          if (!ordersSyncedFromFirebase) {
+            syncOrdersAndTrashFromRest('☁️ Firebase REST Sync Active').catch(() => {});
+          }
+        } else {
+          const localId = 'LOCAL-' + Date.now();
+          allData.unshift({ id: localId, ...payload });
+          sortOrdersList(allData);
+          saveLocalOrdersCache();
+          rebuildOrderSuggestionsFromData();
+          updateMonthDropdown();
+          renderUI();
+          logAdminActivity('ADD_ORDER', `${payload.custName || 'Customer'} - ${payload.productName || 'Item'} (₹${sellPrice.toFixed(0)})`, localId);
+        }
+        const draftBar = document.getElementById('draftRestoreBar');
+        if (draftBar) draftBar.style.display = 'none';
+        document.getElementById('ledgerForm').reset();
+        clearProductImageSelection();
+        setTodayDate();
+        document.getElementById('quantity').value = 1;
+        handlePaymentStatusChange();
+        resetFormHistoryBaseline();
+        showFormFeedback(`✅ Entry (${currentAdmin.adminName}) Firebase mein save ho gayi!`, false);
       }
-      const draftBar = document.getElementById('draftRestoreBar');
-      if (draftBar) draftBar.style.display = 'none';
-      document.getElementById('ledgerForm').reset();
-      clearProductImageSelection();
-      setTodayDate();
-      document.getElementById('quantity').value = 1;
-      handlePaymentStatusChange();
-      showFormFeedback(`✅ Entry (${currentAdmin.adminName}) Firebase mein save ho gayi!`, false);
     } catch (err) {
       showFormFeedback('❌ Error: ' + (err && err.message ? err.message : 'Unknown error'), true);
       showAppToast("Error: " + (err && err.message ? err.message : 'Unknown error'), true);
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = prevText;
+        submitBtn.innerHTML = editingOrderId ? '✅ Order Update Karein' : '💾 Data Save Karein';
       }
     }
   });
@@ -13235,9 +13870,10 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
     };
     const handleDraftSync = () => {
       checkNoticeAutoHide();
-      if (!currentAdmin || !db || typeof firebase === 'undefined') return;
+      if (editingOrderId || !currentAdmin || !db || typeof firebase === 'undefined') return;
       clearTimeout(draftSaveTimer);
       draftSaveTimer = setTimeout(() => {
+        if (editingOrderId) return;
         const payload = collectCurrentDraftPayload(false);
         payload.hasActiveDraft = isDraftMeaningful(payload);
         payload.updatedAt = firebase.firestore.FieldValue.serverTimestamp();
@@ -13245,8 +13881,62 @@ ${sharedStrings.map(s => `  <si><t xml:space="preserve">${xmlEscapeSafe(s)}</t><
           .catch(err => console.error("Draft save karne mein error:", err));
       }, 280);
     };
-    element.addEventListener('input', handleDraftSync);
-    element.addEventListener('change', handleDraftSync);
+    element.addEventListener('input', () => {
+      scheduleFormHistoryRecord();
+      handleDraftSync();
+    });
+    element.addEventListener('change', () => {
+      recordFormHistorySnapshot();
+      handleDraftSync();
+    });
+  });
+
+  // Seed initial clean form snapshot for Undo/Redo baseline
+  resetFormHistoryBaseline();
+
+  // Desktop keyboard shortcuts: Ctrl/Cmd + Z (Undo), Ctrl/Cmd + Y or Ctrl/Cmd + Shift + Z (Redo)
+  function isAnyBlockingModalOpen() {
+    const modalIds = [
+      'billModal', 'partialEditModal', 'deleteConfirmModal', 'adminTeamModal',
+      'adminProfileModal', 'syncInfoModal', 'exportModal', 'khataBookModal',
+      'appConfirmModal', 'liveCameraModal', 'imageLightboxModal'
+    ];
+    return modalIds.some((mid) => {
+      const el = document.getElementById(mid);
+      if (!el) return false;
+      const d = el.style?.display || '';
+      return d && d !== 'none';
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    const modKey = e.ctrlKey || e.metaKey;
+    if (!modKey || e.altKey) return;
+    const key = String(e.key || '').toLowerCase();
+    const isUndoKey = key === 'z' && !e.shiftKey;
+    const isRedoKey = key === 'y' || (key === 'z' && e.shiftKey);
+    if (!isUndoKey && !isRedoKey) return;
+
+    const appEl = document.getElementById('mainAppContainer');
+    if (appEl && appEl.style && appEl.style.display === 'none') return;
+    if (isAnyBlockingModalOpen()) return;
+
+    const activeEl = document.activeElement;
+    const formEl = document.getElementById('ledgerForm');
+    if (activeEl && activeEl !== document.body && activeEl !== document.documentElement) {
+      const tag = String(activeEl.tagName || '').toUpperCase();
+      const isTextField = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || activeEl.isContentEditable;
+      if (isTextField && formEl && typeof formEl.contains === 'function' && !formEl.contains(activeEl)) {
+        return;
+      }
+    }
+
+    e.preventDefault();
+    if (isUndoKey) {
+      window.undoFormChange();
+    } else {
+      window.redoFormChange();
+    }
   });
 
   // ==================== ALANKAR AI VOICE & CHAT ASSISTANT ====================
